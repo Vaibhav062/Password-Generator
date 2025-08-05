@@ -1,2 +1,14 @@
-# Password-Generator
-A simple and secure password generator built with HTML, CSS, and JavaScript. Easily create strong, customizable passwords by selecting length, character types (uppercase, lowercase, numbers, symbols), and more. Perfect for improving your online security and storing unique passwords.
+# 🔐 Password Generator
+
+A lightweight and customizable password generator built using vanilla HTML, CSS, and JavaScript. This tool allows users to generate strong and secure passwords with options for:
+- Password length
+- Uppercase and lowercase letters
+- Numbers and special characters
+
+Ideal for personal or development use where strong passwords are needed.
+
+## 💡 Features
+- Easy-to-use interface
+- Copy-to-clipboard functionality
+- Responsive design
+- Fully client-side, no data is stored
